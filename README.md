@@ -10,14 +10,8 @@
 
 ## 📸 Preview
 
-```md
-![CyberWiFi Monitor](images/dashboard.png)
-```
-
-Exemplo:
-
 <p align="center">
-  <img src="assets/screenshot.png" width="900">
+  <img src="images/dashboard.png" width="900">
 </p>
 
 ---
