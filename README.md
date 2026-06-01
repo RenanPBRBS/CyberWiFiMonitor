@@ -10,8 +10,6 @@
 
 ## 📸 Preview
 
-> Adicione aqui um print do aplicativo
-
 ```md
 ![CyberWiFi Monitor](images/dashboard.png)
 ```
